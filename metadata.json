@@ -1,0 +1,6 @@
+{
+  "name": "EchoMe — Userbot de Telegram con IA",
+  "description": "Userbot de Telegram con clonación de estilo mediante Gemini IA, controlado íntegramente desde un Bot de Telegram privado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
